@@ -19,3 +19,5 @@ python server/main.py
 ```
 
 Nas próximas execuções será necessário executar somente os três últimos comandos com o terminal aberto no diretório ..BD-Sala-de-Situacao.
+
+A API e a UI estarão poderão ser acessadas por rotas adicionadas ao fim do endereço 'localhost:5000'.
