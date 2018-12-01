@@ -14,7 +14,8 @@ cd BD-Sala-de-Situacao
 pip install -r requirements.txt
 mkdir sala_db
 mongod --dbpath sala_db
+export INSERT_KEY=<senha necessária para inserir e atualizar dados no banco>
 python server/main.py
 ```
 
-Nas próximas execuções será necessário executar somente os dois últimos comandos com o terminal aberto no diretório ..BD-Sala-de-Situacao.
+Nas próximas execuções será necessário executar somente os três últimos comandos com o terminal aberto no diretório ..BD-Sala-de-Situacao.
