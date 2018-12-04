@@ -5,18 +5,18 @@ Para inserir dados utilize a rota e adicione o dado que se deseja inserir no seg
 
 /insert?key=INSERT_KEY&json=<json contendo os dados da notícia>
 
-Caso a inserção seja realizada com sucesso será mostrado o id do dado no banco, caso contrário será exibida uma mensagem de erro.
+Caso a inserção seja realizada com sucesso será mostrado o id do dado no banco, caso contrário será retornada uma mensagem de erro.
 
 ### /update
 Para atualizar um dado do banco utilize a rota e adicione o dado que se deseja atualizar no seguinte formato:
 
 /update?key=INSERT_KEY&index=<id do dado que se deseja atualizar>&field=<atributo do dado que se deseja alterar>&content=<novo conteúdo do atributo selecionado>
 
-Caso a atualização seja realizada com sucesso será mostrado o dado atualizado, caso contrário será exibida uma mensagem de erro.
+Caso a atualização seja realizada com sucesso será mostrado o dado atualizado, caso contrário será retornada uma mensagem de erro.
 
 ### /retrieve
 
-A rota '/retrieve' retornará todos os dados armazenados no banco, caso queira filtrar os dados adicione ao fim da rota '?' e os filtros desejados separados pelo caractere '&', os filtros possíveis são:
+A rota '/retrieve' retornará todos os dados armazenados no banco em formato JSON, caso queira filtrar os dados adicione ao fim da rota '?' e os filtros desejados separados pelo caractere '&', os filtros possíveis são:
 
 * title=\<prefixo>
 * coutry=\<prefixo>
