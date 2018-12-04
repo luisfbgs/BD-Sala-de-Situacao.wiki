@@ -18,6 +18,8 @@ export INSERT_KEY=<senha necessária para inserir e atualizar dados no banco>
 python server/main.py
 ```
 
+A INSERT_KEY pode ser definida com qualquer cadeia de caracteres.
+
 Nas próximas execuções será necessário executar somente os três últimos comandos com o terminal aberto no diretório ..BD-Sala-de-Situacao.
 
-A API e a UI estarão poderão ser acessadas por rotas adicionadas ao fim do endereço 'localhost:5000'.
+A API e a UI poderão ser acessadas por requisições HTTP através de rotas adicionadas ao fim do endereço 'localhost:5000'. Como definido em [rotas](../wiki/Rotas).
