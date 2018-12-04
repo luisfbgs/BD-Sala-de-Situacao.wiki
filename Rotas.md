@@ -1,18 +1,27 @@
 ## API
 
+Em todas as rotas, INSERT_KEY deve ser igual ao definido em [Instalação e execução](../Instalação-e-execução).
+
 ### /insert
 Para inserir dados utilize a rota e adicione o dado que se deseja inserir no seguinte formato:
 
 /insert?key=INSERT_KEY&json=<json contendo os dados da notícia>
 
-Caso a inserção seja realizada com sucesso será mostrado o id do dado no banco, caso contrário será retornada uma mensagem de erro.
+Caso a inserção seja realizada com sucesso será retornado o id do dado no banco, caso contrário será retornada uma mensagem de erro. Ambos os retornos são em formato string.
 
 ### /update
 Para atualizar um dado do banco utilize a rota e adicione o dado que se deseja atualizar no seguinte formato:
 
-/update?key=INSERT_KEY&index=<id do dado que se deseja atualizar>&field=<atributo do dado que se deseja alterar>&content=<novo conteúdo do atributo selecionado>
+/update?key=INSERT_KEY&index=\<id do dado que se deseja atualizar\>&field=<atributo do dado que se deseja alterar>&content=<novo conteúdo do atributo selecionado>
 
-Caso a atualização seja realizada com sucesso será mostrado o dado atualizado, caso contrário será retornada uma mensagem de erro.
+Caso a atualização seja realizada com sucesso será mostrado o dado atualizado em formato JSON, caso contrário será retornada uma mensagem de erro em formato string.
+
+### /delete
+Para apagar um dado do banco utilize a rota e adicione o id do dado que deseja apagar no seguinte formato:
+
+/delete?key=INSERT_KEY&index=\<id do dado que se deseja apagar\>
+
+Caso a deleção seja realizada será retornada uma mensagem de sucesso, caso contrário será retornada uma mensagem de erro. Ambos são retornados em formato string.
 
 ### /retrieve
 
