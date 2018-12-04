@@ -7,4 +7,7 @@ Foi utilizado mongoDB como SGBD, python3 como linguagem de programação e os m�
 O sistema é dividido em duas partes principais a API e a UI.
 
 ## API
-É definida uma interface para comunicação com o banco de dados num formato amigável para máquinas. É feito via HTTP por URLs, o padrão é detalhado em [Rotas](../wiki/Rotas). Os principais usuários são outros artefatos que queiram interagir com o banco de dados.
+Foi definida uma interface para comunicação com o banco de dados num formato amigável para máquinas. É feito via HTTP por URLs, o padrão é detalhado em [Rotas](../wiki/Rotas). Os principais usuários são outros Sistemas de Informação que queiram interagir com o banco de dados.
+
+## UI
+Para interação num formato mais amigável para pessoas fizemos a UI.
