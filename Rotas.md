@@ -1,6 +1,6 @@
 ## API
 
-Em todas as rotas, INSERT_KEY deve ser igual ao definido em [Instalação e execução](/Instalação-e-execução).
+Em todas as rotas, INSERT_KEY deve ser igual ao definido em [Instalação e execução](../wiki/Instalação-e-execução).
 
 ### /insert
 Para inserir dados utilize a rota e adicione o dado que se deseja inserir no seguinte formato:
